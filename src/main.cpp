@@ -5,6 +5,7 @@
 #include <vector>
 
 #include "scenarios/phantom_race.hpp"
+#include "scenarios/silent_deadlock.hpp"
 #include "scenarios/scenario.hpp"
 
 struct Config {
@@ -37,6 +38,7 @@ static Config parse_args(int argc, char* argv[]) {
 int main(int argc, char* argv[]) {
     std::vector<std::unique_ptr<Scenario>> scenarios;
     scenarios.push_back(std::make_unique<PhantomRace>());
+    scenarios.push_back(std::make_unique<SilentDeadlock>());
 
     if (argc < 2) {
         print_usage(scenarios);

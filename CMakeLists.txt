@@ -8,6 +8,7 @@ set(CMAKE_EXPORT_COMPILE_COMMANDS ON)
 add_executable(raceforge
     src/main.cpp
     src/scenarios/phantom_race.cpp
+    src/scenarios/silent_deadlock.cpp
 )
 
 target_compile_options(raceforge PRIVATE
